@@ -1,0 +1,14 @@
+name: Feature request
+description: A new kind of hang, a new task runner, or a new fix to try.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Which command leaves your agent waiting?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like nohang to do
