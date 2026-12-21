@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nohang"
+dynamic = ["version"]
+description = "Find the commands in your repo that leave a coding agent waiting forever (prompts, editors, pagers, watch mode, servers) and write the versions that return into AGENTS.md."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Victor Barrera" }]
+keywords = ["coding-agents", "agents-md", "claude-code", "codex", "opencode", "cli", "non-interactive", "devex", "npm-scripts"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/victorbarrera1/nohang"
+Issues = "https://github.com/victorbarrera1/nohang/issues"
+Changelog = "https://github.com/victorbarrera1/nohang/blob/main/CHANGELOG.md"
+
+[project.scripts]
+nohang = "nohang.cli:main"
+
+[tool.hatch.version]
+path = "src/nohang/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nohang"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
