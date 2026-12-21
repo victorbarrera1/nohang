@@ -4,6 +4,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-21
+
 ### Added
 
 - Finds commands in `package.json` scripts (npm, pnpm, yarn, bun), `Makefile` targets and `justfile` recipes, or takes them as arguments.
