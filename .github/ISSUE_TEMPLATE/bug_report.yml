@@ -1,0 +1,23 @@
+name: Bug report
+description: nohang missed a hang, blamed a command wrongly, or suggested a fix that doesn't work.
+labels: [bug]
+body:
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and output
+      description: The command, whether you used `--tty`, and what nohang printed. `--format json` helps.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and OS
+      description: Output of `nohang --version`, your OS, and the tool behind the command (vitest 3, npm 11...).
